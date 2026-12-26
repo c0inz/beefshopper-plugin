@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "beefshopper",
+  "displayName": "Beefshopper",
+  "version": "1.0.0",
+  "description": "Compare US home-delivery boneless ribeye steaks, roasts, and gift boxes by price per pound, grade, aging, raising, and delivery window.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find the best dry-aged USDA Prime ribeye under $55/lb in stock",
+    "Find a ribeye gift under $150 that ships within 3 business days",
+    "Which home-delivery ribeyes are on sale right now?"
+  ],
+  "author": {
+    "name": "Beefshopper",
+    "email": "support@beefshopper.com",
+    "url": "https://beefshopper.com"
+  },
+  "homepage": "https://beefshopper.com/agents",
+  "repository": "https://github.com/c0inz/beefshopper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "beef",
+    "ribeye",
+    "steak",
+    "shopping",
+    "comparison"
+  ]
+}
