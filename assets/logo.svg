@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Beefshopper">
+  <rect width="512" height="512" rx="112" fill="#1B1A18"/>
+  <g transform="translate(56 101.5) scale(9.0909)">
+    <path fill="#E0533D" d="M4 19C2 9 12 2 24 2.6 35 3.2 42 9.4 41.4 18 40.8 27 32.6 32.4 22.4 32 12.6 31.6 5.4 27.2 4 19Z"/>
+    <path fill="#D53B0E" d="M4 19C2 9 12 2 24 2.6c6 .3 10.8 2.4 13.6 5.6C31 6.8 24 7.6 18.6 11 13 14.6 10.6 20.2 11.6 27 12 29 12.6 30.4 13.4 31.4 8 29 4.8 24.8 4 19Z"/>
+    <path fill="#B8402C" d="M19.6 19.4c-.4-4.6 3.4-7.6 8-7.2 4.4.4 7 3.4 6.4 7.2-.6 4-4.2 6-8 5.6-3.6-.4-6-2.2-6.4-5.6Z"/>
+    <rect x="23" y="16" width="5" height="1.8" rx=".9" fill="#FAF6EE" transform="rotate(-14 25 17)"/>
+    <rect x="26" y="21" width="4" height="1.6" rx=".8" fill="#FAF6EE"/>
+  </g>
+</svg>
